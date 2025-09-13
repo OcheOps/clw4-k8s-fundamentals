@@ -90,19 +90,6 @@ kubectl -n clw4 get svc web-svc -o wide
 
 ---
 
-## Git push (create your own repo)
-
-```bash
-git init
-git add .
-git commit -m "Week 4 — Kubernetes Fundamentals starter"
-git branch -M main
-git remote add origin <YOUR_GITHUB_REPO_URL>
-git push -u origin main
-```
-
----
-
 ## Troubleshooting
 - **NodePort closed**: ensure port 30080 is free locally, or let Kubernetes pick one by removing `nodePort`.
 - **Pods CrashLoopBackOff**: `kubectl -n clw4 describe pod <pod>` and `kubectl logs`.
